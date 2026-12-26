@@ -1,0 +1,15 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Novo conjunto 1": {
+            "$fn": "64",
+            "arquivo_svg": "desenho.svg",
+            "engrossar_linhas": "0",
+            "eps": "0.01",
+            "espessura_base": "0.40000000000000002",
+            "espessura_desenho": "2",
+            "largura_mm": "50",
+            "usar_base": "false"
+        }
+    }
+}
