@@ -1,0 +1,39 @@
+=== PRINT MANIFEST v24 (Creality Ender 3 V3 SE: 220x220x250mm, safe<=210x210x240mm, 0.4mm nozzle, PETG) ===
+STL File                         Qty  Size (X x Y x Z mm)      Ender3  NonManif
+----------------------------------------------------------------------------------
+corner_node_bottom.stl             4   28.5 x  28.5 x  24.0 mm  OK             0
+corner_node_top.stl                4   28.5 x  28.5 x  28.0 mm  OK             0
+corner_foot_tpu.stl                4   22.0 x  22.0 x  13.9 mm  OK             0
+pillar_vertical.stl                4   25.0 x  25.0 x 174.0 mm  OK             0
+beam_x.stl                         4  178.0 x  20.0 x  20.0 mm  OK             0
+beam_y.stl                         4   20.0 x 170.0 x  20.0 mm  OK             0
+bottom_tie_bar.stl                 2  179.4 x  18.0 x   6.0 mm  OK             0
+top_plate.stl                      1  179.4 x 171.4 x   4.0 mm  OK             0
+panel_left.stl                     1    3.4 x 187.6 x 157.4 mm  OK             0
+panel_right.stl                    1    3.4 x 187.6 x 157.4 mm  OK             0
+panel_front_right.stl              1   79.4 x   3.4 x 157.4 mm  OK             0
+panel_front_top_hdd.stl            1  116.2 x   3.4 x  22.7 mm  OK             0
+panel_front_bot_hdd.stl            1   99.4 x   3.4 x  13.0 mm  OK             0
+panel_rear_top_hex.stl             1  195.6 x   3.4 x  45.7 mm  OK             0
+rear_io_shield_panel.stl           1  195.6 x   3.8 x  84.0 mm  OK             0
+cage_left_unit.stl                 1   17.5 x 148.0 x 144.0 mm  OK             0
+divider_internal_complete.stl      1   30.0 x 154.6 x 170.0 mm  OK             0
+backstop_bridge.stl                4  103.4 x   6.0 x  28.3 mm  OK             0
+fs_shelf.stl                       1   57.0 x 130.0 x  38.0 mm  OK             0
+hub_s_cradle.stl                   1  154.0 x  38.0 x  24.0 mm  OK             0
+hub_b_cradle.stl                   1  168.0 x  26.8 x  20.0 mm  OK             0
+fr_hood_scoop.stl                  1   54.0 x  21.0 x 123.5 mm  OK             0
+fr_spine_body.stl                  1   13.0 x   8.2 x 152.0 mm  OK             0
+fr_plate_bot.stl                   1   54.0 x   8.0 x  25.0 mm  OK             0
+accent_strip.stl                   8    2.3 x   2.7 x 157.5 mm  OK             0
+caddy_single.stl                   4   90.6 x 140.5 x  22.5 mm  OK             0
+eject_spring.stl                   8   19.8 x  17.7 x  15.0 mm  OK             0
+latch_arm.stl                      4   19.8 x  99.3 x  12.6 mm  OK             0
+latch_pin.stl                      4    7.0 x   7.0 x  26.9 mm  OK             0
+printed_bolt_m5_20mm.stl          24    8.6 x   9.2 x  23.2 mm  OK             0
+printed_bolt_m5_30mm.stl          22    8.6 x   9.2 x  33.2 mm  OK             0
+printed_nut_m5.stl                46    8.0 x   9.2 x   4.2 mm  OK             0
+----------------------------------------------------------------------------------
+ALL_FIT_ENDER3_V3_SE: True
+Recommended hardware: Stainless/black-oxide M5x20mm (24x) + M5x30mm (22x) + M5 hex nuts (46x) for durable torque.
+Beam tenons (9x9x7mm) are slip-fit; add a light dab of CA glue only if desired (already captured by bolted panels).

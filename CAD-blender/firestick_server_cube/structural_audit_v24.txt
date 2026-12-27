@@ -1,0 +1,25 @@
+=== CABLE COLLISION AUDIT ===
+ZERO_COLLISIONS: all 8 cable segments clear!
+
+=== PETG STRUCTURAL CHECK (conservative interlayer limit = 20 MPa, 3x dynamic factor) ===
+Caddy floor (h=4.0mm, F_dyn=8.83N): sigma=2.10 MPa, delta=0.273 mm, FoS=9.5x
+L-rail w/ 45deg gusset (b=146mm, h_root=13.0mm): sigma=0.006 MPa, FoS=3105x
+4x Frame pillars (20x20mm, F_tot_dyn=60N): sigma_comp=0.0375 MPa, FoS=1200x
+PETG serpentine spring (5 folds, t=0.84mm, L=19.0mm): sigma_XY=20.5 MPa, FoS=2.19x
+Mortise-tenon joints: 9x9x8mm (pillars) & 9x9x7mm (beams) w/ 0.25mm clearance + M5 cross-lock bolt. Panel mounts: M5 through-bore + captive hex nut trap.
+
+=== PHYSICAL HARDWARE SUPPORT AUDIT (ZERO FLOATING PARTS!) ===
+hub_silver_body -> hub_s_cradle (Z=182.0, gap=0.0mm) -> 4x hangers bolted under top_plate (Z=202.0, gap=0.0mm)
+hub_black_body  -> hub_b_cradle (Z=98.0, gap=0.0mm) -> spans X=20..188 anchored to rear pillars (gap=0.0mm)
+firestick_body  -> fs_shelf (Z=46.0, gap=0.0mm) -> 4x legs on bottom_tie_f/b (Z=13.0) + arm to divider (X=127.4, gap=0.0mm)
+cage_left_unit  -> seated at Z=20.0 on top of beam_y_0_0 (ZERO overlap)
+bottom_tie_f/b  -> seated at Z=7..13.0 inside drop-in U-saddles on beam_y_0_0/1_0 w/ 7.0mm SOLID shelf underneath (Y=48, 116; ZERO overlap)
+
+=== HOT-SWAP LATCH KINEMATIC AUDIT (MONOLITHIC RAMP-CAM + LEAF SPRING) ===
+Pivot: (114.2, 8.0) | Tooth catch: 2.8mm inside notch (X=106.6..109.4) | Clear unlock: LEFT (-X) 1.7mm -> -11.5 deg (tooth X>=109.6); full -14.5 deg (push 2.2mm -> tooth X=110.6..111.4)
+Auto-relatch: 35 deg front ramp cam (Y=19..23) -> caddy insertion (+Y) deflects latch out & snaps into notch; flat 90 deg rear shoulder (Y=26) deadlocks against eject_spring.
+Integrated PETG leaf spring: L=68mm (Y=26..94), t=1.2mm (3 perimeters), root flare (Kt~1.18), free-state preload=4.0mm
+Nonlinear elastica: LOCK: 3.7 MPa / F_tooth=0.52N | UNLOCK(-11.5 deg): 20.1 MPa (FoS=2.24x) / F_tab=5.2N | FULL(-14.5 deg): 24.3 MPa (FoS=1.85x) / F_tab=6.3N
+Finger grip: 4+4 vertical serrated ribs (0.65mm proud, 0.85mm base) on +X right & -Y front faces of latch_tab (0 overhangs printed flat in XY).
+Note: free-state spring bow extends 4.0mm past divider X=122.4 in static CAD pose (preload when mounted); all 4 bays closed & locked (red latches).
+Pin retention: d=3.9mm shaft / d=4.4mm bore w/ 1.0mm flex slit on lower barb.
